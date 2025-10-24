@@ -1,0 +1,9 @@
+###
+GET http://localhost:8080/api/hr/reports/employees
+
+###
+Get http://localhost:8080/api/hr/reports/employees/department?id=8
+
+###
+Get http://localhost:8080/api/hr/reports/employees/country?id=CA
+
